@@ -15,8 +15,8 @@ export default function Navbar() {
       className="flex items-center justify-between px-6 py-4 backdrop-blur-sm border-b border-white/10"
     >
       <Link href="/" className="flex items-center space-x-2">
-        <Image src="/logo.png" alt="Read or Rot" width={32} height={32} />
-        <span className="text-white font-medium text-xl">Read or Rot</span>
+        <Image className=" rounded-full" src="/logo.png" alt="Read or Rot" width={32} height={32} />
+        <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-600">Read or Rot</span>
       </Link>
 
       <div className="hidden md:flex items-center space-x-8">

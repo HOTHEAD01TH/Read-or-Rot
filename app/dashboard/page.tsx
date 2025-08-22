@@ -134,7 +134,7 @@ export default function Dashboard() {
                   <div>
                     <label className="text-white text-sm font-medium mb-2 block">Brainrot Style</label>
                     <select 
-                      className="w-full bg-white/10 border border-white/20 rounded-lg px-3 py-2 text-white"
+                      className="w-full bg-black/60 border border-white/20 rounded-lg px-3 py-2 text-white"
                       value={selectedBrainrotType}
                       onChange={(e) => setSelectedBrainrotType(e.target.value)}
                     >
@@ -150,7 +150,7 @@ export default function Dashboard() {
                   <div>
                     <label className="text-white text-sm font-medium mb-2 block">Voice Style</label>
                     <select 
-                      className="w-full bg-white/10 border border-white/20 rounded-lg px-3 py-2 text-white"
+                      className="w-full bg-black/60 border border-white/20 rounded-lg px-3 py-2 text-white"
                       value={selectedVoiceStyle}
                       onChange={(e) => setSelectedVoiceStyle(e.target.value)}
                     >
